@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Telegram Web</title>
+
+<style>
+    body {
+        margin: 0;
+        background-color: #1e1e1e;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        text-align: center;
+        max-width: 360px;
+    }
+
+    .qr-box {
+        background: #fff;
+        padding: 16px;
+        border-radius: 16px;
+        display: inline-block;
+        margin-bottom: 20px;
+    }
+
+    .qr-box img {
+        width: 220px;
+        height: 220px;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        font-weight: 500;
+    }
+
+    .steps {
+        text-align: left;
+        margin: 0 auto 30px;
+        max-width: 300px;
+    }
+
+    .step {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 10px;
+    }
+
+    .number {
+        background: #6c5ce7;
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        text-align: center;
+        line-height: 22px;
+        font-size: 12px;
+        margin-right: 10px;
+    }
+
+    .links a {
+        display: block;
+        margin-top: 12px;
+        color: #6c5ce7;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .links a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="qr-box">
+        <!-- Demo QR (replace if needed) -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=TelegramDemo" alt="QR Code">
+    </div>
+
+    <h2>Log in to Telegram by QR Code</h2>
+
+    <div class="steps">
+        <div class="step">
+            <div class="number">1</div>
+            <div>Open Telegram on your phone</div>
+        </div>
+        <div class="step">
+            <div class="number">2</div>
+            <div>Go to <b>Settings → Devices → Link Desktop Device</b></div>
+        </div>
+        <div class="step">
+            <div class="number">3</div>
+            <div>Point your phone at this screen</div>
+        </div>
+    </div>
+
+    <div class="links">
+        <a href="#">LOG IN BY PHONE NUMBER</a>
+        <a href="#">LOG IN WITH PASSKEY</a>
+    </div>
+</div>
+
+</body>
+</html>
